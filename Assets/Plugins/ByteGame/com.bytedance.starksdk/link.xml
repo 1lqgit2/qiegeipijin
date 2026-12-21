@@ -1,0 +1,10 @@
+<linker>
+  <assembly fullname="UnityEngine.CoreModule">
+    <type fullname="UnityEngine.Rendering.GraphicsSettings" preserve="all" />
+  </assembly>
+  <!-- 抖音SDK反射/JSON序列化相关程序集，避免 Managed Stripping (Medium) 裁剪字段导致回调解析异常 -->
+  <assembly fullname="ttsdk" preserve="all" />
+  <assembly fullname="TTLitJson" preserve="all" />
+  <assembly fullname="TTWebGL" preserve="all" />
+  <assembly fullname="com.bytedance.ttsdk.ref" preserve="all" />
+</linker>
